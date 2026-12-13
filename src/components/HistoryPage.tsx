@@ -15,7 +15,7 @@ export const HistoryPage: React.FC<HistoryPageProps> = ({ lang, onJumpTo3D }) =>
   const epochJumpTarget: Record<string, { stopIndex?: number; inspectId?: string }> = {
     'early-harappan': { stopIndex: 13 },
     'mature-harappan': { stopIndex: 1, inspectId: 'great-bath' },
-    'late-decline': { stopIndex: 15 },
+    'late-decline': { stopIndex: 14, inspectId: 'deadman-lane' },
     'kushan-stupa': { stopIndex: 8, inspectId: 'stupa' },
     'discovery-1922': { stopIndex: 16 },
   };

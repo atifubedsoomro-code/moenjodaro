@@ -32,50 +32,50 @@ export const HISTORY_EPOCHS: HistoryEpoch[] = [
     years: 'c. 2600 – 1900 BCE',
     en: {
       phase: '02 · Golden City Peak',
-      title: 'Forty Thousand Citizens in Planned Bricks',
+      title: '40,000 Citizens Across 300 Hectares',
       summary:
-        'Mohenjo-daro grew into one of the largest cities in the ancient world—built from millions of uniform baked bricks on straight north–south streets. Around 40,000 people lived without giant royal palaces or war statues.',
+        'Mohenjo-daro spanned roughly 240 to 300 hectares along the Indus—housing 40,000 to 41,000 people on 10-meter-wide avenues and straight side lanes, with zero royal palaces or war monuments.',
       highlights: [
-        'Elevated Citadel mound held the Great Bath, Granary blocks, and Assembly Hall.',
+        'Fortified Citadel mound with thick brick walls and bastions held the Great Bath and Granary.',
         'More than 700 brick wells and covered street drains kept every neighborhood clean.',
         'Merchants used square soapstone seals and stone cube weights across sea trade to Mesopotamia.',
       ],
     },
     ur: {
       phase: '۰۲ · سنہری عروج',
-      title: 'چالیس ہزار آبادی کا منصوبہ بند شہر',
+      title: 'تین سو ہیکٹر میں چالیس ہزار آبادی',
       summary:
-        '۲۶۰۰ ق م تک موہنجو داڑو دنیا کے بڑے شہروں میں شامل ہو گیا۔ لاکھوں یکساں پکی اینٹوں سے سیدھی گلیاں، زیرِ زمین نالیاں اور بلند قلعہ تعمیر کیا گیا۔',
+        '۲۶۰۰ ق م تک موہنجو داڑو ۲۴۰ سے ۳۰۰ ہیکٹر پر پھیل گیا۔ چالیس ہزار سے زائد شہری ۱۰ میٹر چوڑی سڑکوں اور سیدھی گلیوں میں بغیر کسی شاہی محل کے رہتے تھے۔',
       highlights: [
-        'قلعہ ٹیلے پر عظیم حمام، غلہ گودام اور ستونوں والا ہال قائم تھے۔',
+        'مضبوط دیواروں اور برجوں والے قلعہ ٹیلے پر عظیم حمام اور غلہ گودام قائم تھے۔',
         'سات سو سے زائد کنوؤں اور ڈھکی نالیوں نے صفائی کا بہترین نظام دیا۔',
         'تاجر صابنی پتھر کی مہروں اور معیاری باٹوں سے خلیج و میسوپوٹیمیا تک تجارت کرتے تھے۔',
       ],
-  },
+    },
   },
   {
     id: 'late-decline',
     years: 'c. 1900 – 1700 BCE',
     en: {
-      phase: '03 · Gradual Farewell',
-      title: 'Shifting Rivers & Quiet Streets',
+      phase: '03 · Gradual Farewell & The 44 Skeletons',
+      title: 'Shifting Rivers & The Myth of "Mound of the Dead"',
       summary:
-        'There was no single battle that ended the city. Instead, weaker monsoon rains, shifts in river paths, and falling long-distance trade made city life hard to keep up. Over generations, families packed up and moved east.',
+        'No battle or invasion destroyed Mohenjo-daro. Only 42 to 44 scattered skeletons were ever found in late upper lanes like Deadman Lane (HR-A) and DK-G—modern bone analysis proved zero weapon wounds, showing peaceful decline as rains failed.',
       highlights: [
-        'Brick maintenance slowed down and big public buildings like the Great Bath went dry.',
-        'Windblown sand and river silt slowly covered empty rooms and lanes.',
-        'Skills in pottery, farming, and cotton craft lived on in smaller villages.',
+        'Modern bone studies (Kenneth Kennedy) debunked the old massacre theory—skulls show weathering, not swords.',
+        'No formal city cemetery existed inside Mohenjo-daro; late-phase squatters buried a few dozen dead in ruins.',
+        'Weaker monsoons and Indus river shifts led families to gradually migrate east.',
       ],
     },
     ur: {
-      phase: '۰۳ · بتدریج زوال',
-      title: 'بدلتا دریا اور خاموش گلیاں',
+      phase: '۰۳ · بتدریج زوال اور ۴۴ ڈھانچے',
+      title: 'بدلتا دریا اور "مردوں کے ٹیلے" کی حقیقت',
       summary:
-        'شہر کسی ایک جنگ سے تباہ نہیں ہوا۔ بارشوں کی کمی، دریائے سندھ کے رخ کی تبدیلی اور تجارت کی کمزوری کے باعث لوگ آہستہ آہستہ مشرق کی طرف ہجرت کر گئے۔',
+        'موہنجو داڑو کسی جنگ سے تباہ نہیں ہوا۔ ایچ آر (ڈیڈ مین لین) اور ڈی کے جی میں ملنے والے ۴۲ تا ۴۴ ڈھانچوں پر جدید سائنسی تحقیق نے ثابت کیا کہ ان پر تلوار یا جنگ کا کوئی زخم نہیں تھا۔',
       highlights: [
-        'عمارتوں کی مرمت رک گئی اور عظیم حمام خشک ہو گیا۔',
-        'ہوا کی ریت اور دریا کی گاد نے خالی گھروں اور گلیوں کو ڈھانپ لیا۔',
-        'زراعت اور دستکاری کی روایات قریبی دیہات میں زندہ رہیں۔',
+        'ماہرِ بشریات کینیتھ کینیڈی نے ثابت کیا کہ ہڈیوں پر نشانات موسمی اثرات کے تھے، جنگ کے نہیں۔',
+        'شہر کے اندر کوئی باقاعدہ قبرستان نہیں ملا؛ یہ آخری دور کے چند افراد کے آثار تھے۔',
+        'بارشوں کی کمی اور دریائے سندھ کے رخ بدلنے پر خاندان مشرق کی طرف ہجرت کر گئے۔',
       ],
     },
   },

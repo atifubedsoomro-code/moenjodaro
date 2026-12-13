@@ -252,7 +252,7 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
     return o;
   };
 
-  // Citadel terraced mound, retaining walls, bastions & processional ramp
+  // Citadel terraced mound, retaining walls, defensive bastions & processional ramp
   addBox(40, 4.8, 62, -30, 0, 0);
   addBox(43, 3.2, 65, -30, 0, 0);
   addBox(46, 1.6, 68, -30, 0, 0);
@@ -262,13 +262,21 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
   }
   for (const [bx, bz] of [
     [-50, -31],
-    [-50, 31],
-    [-10, -31],
-    [-10, 31],
+    [-50, -15],
     [-50, 0],
+    [-50, 15],
+    [-50, 31],
+    [-30, -31],
+    [-30, 31],
+    [-10, -31],
+    [-10, -12],
+    [-10, 31],
   ]) {
-    room(bx, bz, 3.8, 3.8, 0, 5.2);
+    room(bx, bz, 3.8, 3.8, 0, 5.4);
   }
+  // Lower Town western boundary embankment wall
+  wall(2, -16, 44, 0, 0, 2.2);
+  wall(2, 24, 34, 0, 0, 2.2);
   for (let i = 0; i < 10; i++) {
     addBox(1.1, Math.max(0.4, 4.8 - i * 0.46), 4.6, -9.2 + i * 1.02, 0, 10);
   }
@@ -336,6 +344,10 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
     [14, -6, 0],
     [38, 18, 0],
     [50, -6, 0],
+    [12, 18, 0],
+    [32, -28, 0],
+    [44, 30, 0],
+    [8, -24, 0],
     [-18, 22, H],
   ]) {
     for (let j = 0; j < 6; j++) {
@@ -795,6 +807,7 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
   bit.receiveShadow = true;
   lifeGroup.add(bit);
 
+  // Rooftop terraces, brick stair accesses, woven sleeping cots (charpais), and street soakage jars
   for (const [x, z] of [
     [32, 12],
     [44, -12],
@@ -802,11 +815,26 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
     [20, 24],
     [8, 12],
     [44, 24],
+    [20, -12],
+    [32, 0],
   ]) {
     addProp(bx(5.4, 0.12, 4.8), 0xd9cdb4, x, 3.35, z);
     addProp(bx(5.6, 0.18, 0.35), 0x7c4f2b, x, 3.5, z - 2.2);
     for (const a of [-2.4, 2.4]) {
       for (const b of [-2.1, 2.1]) addProp(limb(0.07, 0.07, 3.35, 1.67), 0x6b4a2c, x + a, 0, z + b);
+    }
+    // Woven wooden charpai sleeping cot on rooftop terrace
+    addProp(bx(1.7, 0.12, 0.95), 0xd6c39c, x - 0.7, 3.68, z + 0.4);
+    for (const lx of [-1.45, 0.05]) {
+      for (const lz of [-0.02, 0.82]) addProp(limb(0.04, 0.04, 0.28, 0.14), 0x5c3e24, x + lx, 3.38, z + lz);
+    }
+    // Second cot for family sleeping under cool night stars
+    addProp(bx(1.5, 0.12, 0.9), 0xcab58c, x + 1.1, 3.68, z - 0.5);
+  }
+  // Street soakage jars recessed along First Street and Second Street drains
+  for (const sx of [14, 26]) {
+    for (let sz = -30; sz <= 30; sz += 15) {
+      addProp(new THREE.CylinderGeometry(0.45, 0.38, 0.25, 12), 0x9c5136, sx + 0.85, 0.12, sz);
     }
   }
 
@@ -1079,6 +1107,13 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
   for (const x of [-9, -3]) {
     for (const z of [-26, -22]) addProp(limb(0.06, 0.06, 3, 1.5), 0x555555, x, 0, z, siteGroup);
   }
+  // HR-A Sector Deadman Lane archaeological preservation marker & shade frame
+  addProp(bx(4.8, 0.08, 2.4), 0x8f7c66, 18, 0.04, 24, siteGroup);
+  addProp(bx(1.2, 0.9, 0.22), 0x2f6f8f, 16.2, 0.5, 25.5, siteGroup);
+  addProp(bx(4.2, 0.06, 2.8), 0xd8c3a0, 18, 2.4, 24, siteGroup);
+  for (const px of [16.1, 19.9]) {
+    for (const pz of [22.8, 25.2]) addProp(limb(0.05, 0.05, 2.4, 1.2), 0x4f4c48, px, 0, pz, siteGroup);
+  }
 
   /* ---------------- WEATHER, DUST, DUNES & RAIN ---------------- */
   const dustPts = makePoints(1800, () => [rnd(90, -90), rnd(28), rnd(70, -70)], 0.14, 0xffdca0);
@@ -1208,6 +1243,7 @@ transformed*=step(uFin*(.25+.5*clamp(instanceMatrix[3].y/4.5,0.,1.)),fract(sin(d
     ['Great Bath · 12 × 7 × 2.5 m', 'عظیم حمام · ۱۲ × ۷ × ۲٫۵ م', -27, H + 0.1, 1.6, 3, 'p'],
     ['Covered brick sewer', 'ڈھکی ہوئی اینٹوں کی نالی', 17, 0.3, -12, 9, 'p'],
     ['Wedge-brick water well', 'ہلالی اینٹوں کا کنواں', 22.6, 0.3, 4, 10, 'p'],
+    ['Deadman Lane · 44 Late Finds', 'ڈیڈ مین لین · ۴۴ آثار', 18, 5.2, 24, 15, 'l', 1.2],
     ['1920s dig layers', 'کھدائی کی تہیں', -6, 4, -30, 16, 'l', 2.3],
   ];
 
