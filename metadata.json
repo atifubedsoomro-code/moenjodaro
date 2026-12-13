@@ -1,0 +1,6 @@
+{
+  "name": "Moenjodaro 3D",
+  "description": "Interactive 3D reconstruction and archaeological explorer of Mohenjo-daro, the ancient Indus Valley city (c. 2500 BCE), featuring bilingual English and Urdu narration, click-to-inspect monuments and artifacts, and subterranean drainage scan mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

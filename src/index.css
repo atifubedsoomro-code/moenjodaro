@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-editorial: "Lora", Georgia, serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: #05070c;
+  color: #f9f4ec;
+}
+
+[lang="ur"] body,
+[lang="ur"] button,
+[lang="ur"] .ur-font {
+  font-family: var(--font-urdu);
+  line-height: 1.95;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 12, 18, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 197, 135, 0.3);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 197, 135, 0.55);
+}
+
+/* Hide scrollbars inside horizontal chapter dock */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Lock body scroll while language gate is open */
+html:has(body.pre) {
+  overflow: hidden;
+}
